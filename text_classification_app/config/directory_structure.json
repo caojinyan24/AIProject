@@ -1,0 +1,64 @@
+{
+    "target_directory": "/Users/caojinyan/Documents/github/AIProject/text_classification_app/classified_documents",
+    "directory_rules": [
+        {
+            "path": "文学/散文/${author}/${year}",
+            "keywords": [
+                "散文",
+                "随笔",
+                "杂谈",
+                "感悟"
+            ],
+            "description": "散文类文档"
+        },
+        {
+            "path": "学术/论文/${author}/${year}",
+            "keywords": [
+                "摘要",
+                "引言",
+                "结论",
+                "参考文献",
+                "研究表明",
+                "实验结果"
+            ],
+            "description": "学术论文类文档"
+        },
+        {
+            "path": "文学/小说/${author}/ - 小说类文档",
+            "keywords": [],
+            "description": ""
+        },
+        {
+            "path": "文学/诗词/${author} - 诗词类文档",
+            "keywords": [],
+            "description": ""
+        }
+    ],
+    "variable_pattern": "${(.*?)}",
+    "extract_patterns": {
+        "author": [
+            "作者：([^\\n]+)",
+            "作者:([^\\n]+)",
+            "Author:([^\\n]+)",
+            "Written by:([^\\n]+)"
+        ],
+        "year": [
+            "日期：(\\d{4})年",
+            "日期:(\\d{4})年",
+            "Date:(\\d{4})"
+        ],
+        "month": [
+            "日期：\\d{4}年(\\d{1,2})月",
+            "日期:\\d{4}年(\\d{1,2})月",
+            "Date:\\d{4}-(\\d{1,2})"
+        ]
+    },
+    "match_strategy": "best_match",
+    "keep_unknown_in_original": true,
+    "default_variable_values": {
+        "author": "未知作者",
+        "year": "未知年份",
+        "month": "未知月份"
+    },
+    "unmatched_directory": "未匹配"
+}

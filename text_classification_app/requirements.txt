@@ -1,0 +1,21 @@
+# 文本分类AI应用依赖包
+
+# 基础依赖
+# python>=3.13
+
+# 数据处理和分析
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# AI模型和NLP处理
+transformers>=4.40.0
+scipy>=1.12.0
+
+# 文件处理
+tqdm>=4.66.0
+chardet>=5.0.0
+
+# 可选：可视化
+matplotlib>=3.8.0
+seaborn>=0.13.0

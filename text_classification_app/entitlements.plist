@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 允许应用程序访问文件系统 -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    
+    <!-- 允许应用程序访问下载文件夹 -->
+    <key>com.apple.security.files.downloads.read-write</key>
+    <true/>
+    
+    <!-- 允许应用程序访问桌面文件夹 -->
+    <key>com.apple.security.files.desktop.read-write</key>
+    <true/>
+    
+    <!-- 允许应用程序访问文档文件夹 -->
+    <key>com.apple.security.files.documents.read-write</key>
+    <true/>
+    
+    <!-- 关闭沙盒限制（如果需要） -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+    
+    <!-- 允许应用程序执行子进程 -->
+    <key>com.apple.security.inherit</key>
+    <true/>
+    
+    <!-- 允许应用程序使用网络连接 -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+</dict>
+</plist>
