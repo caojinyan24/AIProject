@@ -1,0 +1,72 @@
+{
+  "vocabulary": [
+    {
+      "word": "abandon",
+      "part_of_speech": "v.",
+      "definition": "放弃；抛弃；遗弃",
+      "example": "He had to abandon his journey due to the bad weather."
+    },
+    {
+      "word": "ability",
+      "part_of_speech": "n.",
+      "definition": "能力；才能",
+      "example": "She has the ability to speak three languages."
+    },
+    {
+      "word": "abroad",
+      "part_of_speech": "adv.",
+      "definition": "在国外；到国外",
+      "example": "He went abroad to study last year."
+    },
+    {
+      "word": "absolute",
+      "part_of_speech": "adj.",
+      "definition": "绝对的；完全的",
+      "example": "There is no absolute standard for beauty."
+    },
+    {
+      "word": "absorb",
+      "part_of_speech": "v.",
+      "definition": "吸收；吸引...的注意",
+      "example": "Plants absorb carbon dioxide and release oxygen."
+    },
+    {
+      "word": "abstract",
+      "part_of_speech": "adj.",
+      "definition": "抽象的；理论的",
+      "example": "Abstract art is not to everyone's taste."
+    },
+    {
+      "word": "abundant",
+      "part_of_speech": "adj.",
+      "definition": "丰富的；充裕的",
+      "example": "There are abundant resources in this area."
+    },
+    {
+      "word": "academy",
+      "part_of_speech": "n.",
+      "definition": "学院；研究院",
+      "example": "He graduated from the Royal Academy of Music."
+    },
+    {
+      "word": "accept",
+      "part_of_speech": "v.",
+      "definition": "接受；同意",
+      "example": "She accepted his invitation to dinner."
+    },
+    {
+      "word": "access",
+      "part_of_speech": "n.",
+      "definition": "通道；入口；接近的机会",
+      "example": "Students have free access to the library."
+    }
+  ],
+  "study_history": [
+    {
+      "date": "2025-08-27 19:07:09",
+      "known_count": 0,
+      "unknown_count": 0,
+      "duration": 0.3
+    }
+  ]
+}
