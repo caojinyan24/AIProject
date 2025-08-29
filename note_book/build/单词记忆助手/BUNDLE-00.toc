@@ -1,3 +1,0 @@
-([('dict_note',
-   '/Users/caojinyan/Documents/github/note_book/dist/dict_note',
-   'EXECUTABLE')],)
